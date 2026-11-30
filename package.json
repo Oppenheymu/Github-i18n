@@ -21,9 +21,9 @@
         "pack": "bun run build:prod && bun tooling/pipeline/pack.ts"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.5",
-        "@types/bun": "^1.4.4",
-        "@types/chrome": "^0.3.7",
+        "@biomejs/biome": "^2.6.9",
+        "@types/bun": "^1.4.5",
+        "@types/chrome": "^0.3.8",
         "happy-dom": "^21.0.4",
         "typescript": "^7.0.2"
     }

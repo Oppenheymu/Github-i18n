@@ -22,6 +22,8 @@ on:
   pull_request:
     types: [opened, synchronize, reopened]
 
+permissions: {}
+
 jobs:
   triage-issue:
     if: github.event_name == 'issues'
